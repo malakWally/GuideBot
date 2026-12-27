@@ -79,6 +79,30 @@ The ESP32-CAM runs an Edge Impulse model on the device and sends what it sees, s
 - **Person** → the robot slows down and gives light taps
 
 You can also test this without the camera by sending a label over Bluetooth, for example `STAIRS,0.9` or `PERSON,0.9`.
+### ESP32-CAM Live Camera Server
+
+The ESP32-CAM also supports a standalone camera web server
+for live video monitoring over Wi-Fi.
+
+Features:
+- Live camera streaming through a web browser.
+- QVGA (320 × 240) JPEG image capture.
+- Automatic memory allocation based on PSRAM availability.
+- Latest-frame capture mode to reduce stale frames.
+- Optional flash LED control.
+- Wi-Fi connectivity with local IP address reporting.
+
+#### Running the Camera Server
+
+1. Open the ESP32-CAM sketch in Arduino IDE.
+2. Configure your Wi-Fi SSID and password locally.
+3. Select the appropriate ESP32-CAM board configuration.
+4. Upload the firmware.
+5. Open the Serial Monitor at 115200 baud.
+6. Copy the displayed IP address into your browser.
+
+The computer and ESP32-CAM must be connected to the
+same local network.
 
 ## Getting started
 
